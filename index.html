@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methawin Traithip (X) | Game Dev & IoT Portfolio</title>
+    <!-- SEO Optimization -->
+    <meta name="description" content="Portfolio of Methawin Traithip (X), a 16-year-old passionate Game Developer and IoT Enthusiast. C++, C#, HTML5, Arduino, WRO Bronze Medalist.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Orbitron:wght@400;600;800;900&family=Prompt:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- CRT Scanline & Vignette Effect -->
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-bracket">&lt;</span><span class="logo-name">MT_DEV</span><span class="logo-bracket">/&gt;</span>
+            <span class="status-dot"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home"><i class="fa-solid fa-terminal"></i> HOME</a></li>
+            <li><a href="#about"><i class="fa-solid fa-user-astronaut"></i> ABOUT</a></li>
+            <li><a href="#experience"><i class="fa-solid fa-microchip"></i> LOGS</a></li>
+            <li><a href="#skills"><i class="fa-solid fa-code"></i> SKILLS</a></li>
+            <li><a href="#portfolio"><i class="fa-solid fa-gamepad"></i> GAMES</a></li>
+            <li><a href="#terminal"><i class="fa-solid fa-laptop-code"></i> CLI</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-satellite-dish"></i> CONNECT</a></li>
+        </ul>
+        <div class="sound-toggle" id="soundToggle" title="Toggle Cyber Audio FX">
+            <i class="fa-solid fa-volume-high"></i>
+        </div>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="cyberCanvas"></canvas>
+        <div class="hero-container">
+            <!-- Left Info Column -->
+            <div class="hero-info">
+                <div class="system-badge">
+                    <span class="pulse-indicator"></span>
+                    <span>SYSTEM ONLINE // CORE_NODE: MT-2026</span>
+                </div>
+                
+                <h1 class="hero-name glitch" data-text="เมธาวินทร์ ไตรทิพย์">เมธาวินทร์ ไตรทิพย์</h1>
+                <h2 class="hero-nickname">&lt; Nickname: <span class="highlight-pink">"เอ็กซ์" (X)</span> /&gt;</h2>
+                
+                <div class="typewriter-container">
+                    <span class="prompt-arrow">&gt;</span>
+                    <span class="tagline" id="typewriter"></span>
+                    <span class="cursor">_</span>
+                </div>
+
+                <div class="tech-stack-pills">
+                    <span class="pill pill-cyan"><i class="fa-brands fa-cuttlefish"></i> C++</span>
+                    <span class="pill pill-purple"><i class="fa-brands fa-windows"></i> C#</span>
+                    <span class="pill pill-green"><i class="fa-solid fa-microchip"></i> Arduino & IoT</span>
+                    <span class="pill pill-orange"><i class="fa-brands fa-html5"></i> HTML5 Web</span>
+                    <span class="pill pill-pink"><i class="fa-solid fa-gamepad"></i> Game Dev</span>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="https://soukix.itch.io" target="_blank" class="btn btn-primary btn-glow">
+                        <i class="fa-solid fa-play"></i> ACCESS ITCH.IO GAMES
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fa-solid fa-satellite-dish"></i> TRANSMIT MESSAGE
+                    </a>
+                </div>
+
+                <!-- Hero Quick Stats Matrix -->
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <div class="stat-num highlight-cyan">🥉 BRONZE</div>
+                        <div class="stat-label">WRO 2025 National</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num highlight-pink">LEADER</div>
+                        <div class="stat-label">NSC 2026 Regional</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num highlight-green">ACTIVE</div>
+                        <div class="stat-label">Game & IoT Dev</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right HUD Hologram Column -->
+            <div class="hero-hud">
+                <div class="hud-card">
+                    <div class="hud-corner top-left"></div>
+                    <div class="hud-corner top-right"></div>
+                    <div class="hud-corner bottom-left"></div>
+                    <div class="hud-corner bottom-right"></div>
+                    
+                    <div class="hud-header">
+                        <span class="hud-title"><i class="fa-solid fa-shield-halved"></i> PILOT_PROFILE // V2.6</span>
+                        <span class="hud-ping"><span class="ping-dot"></span> 60 FPS | 12ms</span>
+                    </div>
+
+                    <div class="avatar-hud-wrapper">
+                        <div class="radar-ring"></div>
+                        <div class="radar-scan"></div>
+                        <img src="profile.jpg" alt="Methawin Traithip" class="hero-avatar" onerror="this.src='รุป/profile.jpg'">
+                        <div class="avatar-overlay-badge">
+                            <i class="fa-solid fa-gamepad"></i> DEV MODE
+                        </div>
+                    </div>
+
+                    <!-- Telemetry Meters -->
+                    <div class="hud-telemetry">
+                        <div class="telem-row">
+                            <span class="telem-label">PROGRAMMING CORE</span>
+                            <span class="telem-val highlight-cyan">C++ / C#</span>
+                        </div>
+                        <div class="telem-bar"><div class="telem-fill" style="width: 90%;"></div></div>
+
+                        <div class="telem-row">
+                            <span class="telem-label">EMBEDDED & HARDWARE</span>
+                            <span class="telem-val highlight-green">ARDUINO / IOT</span>
+                        </div>
+                        <div class="telem-bar"><div class="telem-fill fill-green" style="width: 85%;"></div></div>
+
+                        <div class="telem-row">
+                            <span class="telem-label">GAME MECHANICS DESIGN</span>
+                            <span class="telem-val highlight-pink">LOGIC & PHYSICS</span>
+                        </div>
+                        <div class="telem-bar"><div class="telem-fill fill-pink" style="width: 88%;"></div></div>
+                    </div>
+
+                    <div class="hud-footer">
+                        <div class="sensor-indicator">
+                            <span class="sensor-dot"></span> SENSOR LINK: SYNCED
+                        </div>
+                        <a href="#about" class="hud-link">DETAILS &gt;&gt;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-header">
+            <span class="section-tag">// MODULE_01</span>
+            <h2 class="section-title">INITIALIZE <span class="highlight-cyan">ABOUT_ME</span></h2>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-card terminal-window">
+                <div class="terminal-bar">
+                    <div class="term-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="term-title">bio_data.json</span>
+                </div>
+                <div class="about-content">
+                    <p class="about-lead">
+                        สวัสดีครับ ผมชื่อ <strong>"เอ็กซ์" (เมธาวินทร์ ไตรทิพย์)</strong> นักพัฒนาผู้หลงใหลในความท้าทายของการผสมผสานระหว่าง <span class="highlight-pink">Game Development (สร้างโลกจำลองและการทำงานของเกม)</span> และ <span class="highlight-cyan">Internet of Things (การควบคุมฮาร์ดแวร์และเซนเซอร์จริง)</span>
+                    </p>
+                    <div class="bio-spec-list">
+                        <div class="spec-item">
+                            <span class="spec-key">&gt; ชื่อ - นามสกุล:</span>
+                            <span class="spec-val">เมธาวินทร์ ไตรทิพย์</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-key">&gt; ชื่อเล่น (Alias):</span>
+                            <span class="spec-val highlight-pink">เอ็กซ์ (X)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-key">&gt; วันเดือนปีเกิด:</span>
+                            <span class="spec-val">09 กุมภาพันธ์ 2553</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-key">&gt; อายุ (Age):</span>
+                            <span class="spec-val highlight-cyan">16 ปี</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-key">&gt; สัญชาติ / เชื้อชาติ:</span>
+                            <span class="spec-val">ไทย / ไทย</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education & Training Card -->
+            <div class="education-card hud-card">
+                <div class="hud-corner top-left"></div>
+                <div class="hud-corner top-right"></div>
+                <div class="hud-corner bottom-left"></div>
+                <div class="hud-corner bottom-right"></div>
+                
+                <h3 class="card-heading"><i class="fa-solid fa-graduation-cap highlight-pink"></i> ประวัติการศึกษา (EDUCATION)</h3>
+                
+                <div class="edu-timeline">
+                    <div class="edu-node active">
+                        <div class="node-icon"><i class="fa-solid fa-school"></i></div>
+                        <div class="node-details">
+                            <span class="edu-badge current">ปัจจุบัน</span>
+                            <h4>มัธยมศึกษาตอนปลาย</h4>
+                            <p class="edu-place">โรงเรียนชิโนรสวิทยาลัย</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-node">
+                        <div class="node-icon"><i class="fa-solid fa-book-bookmark"></i></div>
+                        <div class="node-details">
+                            <h4>มัธยมศึกษาตอนต้น</h4>
+                            <p class="edu-place">โรงเรียนแสงอรุณ</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-node">
+                        <div class="node-icon"><i class="fa-solid fa-pencil"></i></div>
+                        <div class="node-details">
+                            <h4>ประถมศึกษา</h4>
+                            <p class="edu-place">โรงเรียนแสงอรุณ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="section">
+        <div class="section-header">
+            <span class="section-tag">// MODULE_02</span>
+            <h2 class="section-title">SYSTEM <span class="highlight-pink">MISSION_LOGS</span></h2>
+            <p class="section-subtitle">บันทึกภารกิจและการแข่งขันระดับประเทศและภูมิภาค</p>
+        </div>
+
+        <div class="cyber-timeline">
+            <!-- Item 1: NSC 2026 -->
+            <div class="cyber-log left">
+                <div class="log-marker">
+                    <i class="fa-solid fa-flag-checkered"></i>
+                </div>
+                <div class="log-content">
+                    <div class="log-header">
+                        <span class="log-year">2026</span>
+                        <span class="log-badge leader">TEAM LEADER</span>
+                    </div>
+                    <h3>National Software Contest (NSC)</h3>
+                    <p>
+                        รับหน้าที่เป็น <strong>หัวหน้าทีม</strong> บริหารจัดการเวลา วางแผนขั้นตอนการทำงานของสมาชิกในทีม และแก้ไขปัญหาโค้ด พาทีมผ่านเข้ารอบเข้าสู่ <strong>การแข่งขันในระดับภูมิภาค</strong> สำเร็จ
+                    </p>
+                    <div class="log-tags">
+                        <span>#TeamLeadership</span>
+                        <span>#ProjectManagement</span>
+                        <span>#SoftwareDev</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2: WRO 2025 -->
+            <div class="cyber-log right">
+                <div class="log-marker medal">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <div class="log-content highlight-border">
+                    <div class="log-header">
+                        <span class="log-year highlight-cyan">2025</span>
+                        <span class="log-badge award">🥉 BRONZE MEDAL</span>
+                    </div>
+                    <h3>World Robot Olympiad (WRO)</h3>
+                    
+                    <div class="log-image-box">
+                        <img src="robot.jpg" alt="World Robot Olympiad Competition" class="log-photo" onerror="this.src='รุป/ robot.jpg'">
+                        <div class="image-label">
+                            <i class="fa-solid fa-robot"></i> ภาพบรรยากาศการแข่งขัน WRO
+                        </div>
+                    </div>
+
+                    <p>
+                        ทำหน้าที่หัวหน้าทีมบริหารจัดการโปรเจกต์หุ่นยนต์ ได้เรียนรู้และปรับปรุงเรื่องการสื่อสารในทีมภายใต้แรงกดดัน จนสามารถนำทีมคว้า <strong>เหรียญทองแดงระดับประเทศ</strong> มาได้
+                    </p>
+                    <div class="log-tags">
+                        <span>#Robotics</span>
+                        <span>#Arduino</span>
+                        <span>#HardwareLogic</span>
+                        <span>#BronzeMedal</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3: Idektep KU 2023 -->
+            <div class="cyber-log left">
+                <div class="log-marker">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <div class="log-content">
+                    <div class="log-header">
+                        <span class="log-year">2023</span>
+                        <span class="log-badge solo">SOLO PROJECT</span>
+                    </div>
+                    <h3>โครงการ Idektep (มหาวิทยาลัยเกษตรศาสตร์)</h3>
+                    <p>
+                        จุดเริ่มต้นที่ได้ทดลองเขียนโปรแกรมเชื่อมต่อกับระบบ <strong>IoT (Internet of Things)</strong> เป็นครั้งแรก และเป็นประสบการณ์ลุยงานเดี่ยวในการออกแบบระบบฮาร์ดแวร์และซอฟต์แวร์
+                    </p>
+                    <div class="log-tags">
+                        <span>#FirstIoT</span>
+                        <span>#EmbeddedSystems</span>
+                        <span>#SelfLearning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-header">
+            <span class="section-tag">// MODULE_03</span>
+            <h2 class="section-title">CORE <span class="highlight-green">TECH_ARSENAL</span></h2>
+            <p class="section-subtitle">ภาษาโปรแกรมมิ่ง ซอฟต์แวร์ และทักษะเฉพาะทาง</p>
+        </div>
+
+        <div class="skills-grid">
+            <!-- Programming Languages -->
+            <div class="skill-card">
+                <div class="card-icon-banner">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>PROGRAMMING</h3>
+                <p class="card-desc">ภาษาหลักสำหรับพัฒนา Logic เกม และ ระบบสมองกล</p>
+                <div class="skill-items-list">
+                    <div class="skill-meter-box">
+                        <div class="meter-head">
+                            <span><i class="fa-brands fa-cuttlefish"></i> C++</span>
+                            <span class="meter-percent">Advanced</span>
+                        </div>
+                        <div class="meter-bar"><div class="meter-fill fill-cyan" style="width: 85%;"></div></div>
+                    </div>
+
+                    <div class="skill-meter-box">
+                        <div class="meter-head">
+                            <span><i class="fa-brands fa-windows"></i> C# (Game Scripting)</span>
+                            <span class="meter-percent">Proficient</span>
+                        </div>
+                        <div class="meter-bar"><div class="meter-fill fill-pink" style="width: 80%;"></div></div>
+                    </div>
+
+                    <div class="skill-meter-box">
+                        <div class="meter-head">
+                            <span><i class="fa-brands fa-html5"></i> HTML5 & Web Logic</span>
+                            <span class="meter-percent">Intermediate</span>
+                        </div>
+                        <div class="meter-bar"><div class="meter-fill fill-orange" style="width: 75%;"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- IoT & Embedded -->
+            <div class="skill-card">
+                <div class="card-icon-banner green-banner">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h3>IOT & ROBOTICS</h3>
+                <p class="card-desc">การควบคุมระบบอัตโนมัติ เซนเซอร์ และไมโครคอนโทรลเลอร์</p>
+                <div class="skill-items-list">
+                    <div class="skill-meter-box">
+                        <div class="meter-head">
+                            <span><i class="fa-solid fa-robot"></i> Arduino System Architecture</span>
+                            <span class="meter-percent">Experienced</span>
+                        </div>
+                        <div class="meter-bar"><div class="meter-fill fill-green" style="width: 88%;"></div></div>
+                    </div>
+
+                    <div class="skill-meter-box">
+                        <div class="meter-head">
+                            <span><i class="fa-solid fa-network-wired"></i> Sensor Integration & Circuits</span>
+                            <span class="meter-percent">Proficient</span>
+                        </div>
+                        <div class="meter-bar"><div class="meter-fill fill-cyan" style="width: 80%;"></div></div>
+                    </div>
+
+                    <div class="skill-meter-box">
+                        <div class="meter-head">
+                            <span><i class="fa-solid fa-satellite"></i> IoT Communication</span>
+                            <span class="meter-percent">Practical</span>
+                        </div>
+                        <div class="meter-bar"><div class="meter-fill fill-pink" style="width: 70%;"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Design & Special Skills -->
+            <div class="skill-card">
+                <div class="card-icon-banner pink-banner">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+                <h3>CREATIVE & SOFT SKILLS</h3>
+                <p class="card-desc">ทักษะการออกแบบ การบริหารงาน และการแก้ปัญหา</p>
+                <div class="skill-pills-cloud">
+                    <span class="skill-chip"><i class="fa-solid fa-pen-nib"></i> ด้านการออกแบบ (Game & UI Design)</span>
+                    <span class="skill-chip"><i class="fa-solid fa-puzzle-piece"></i> การแก้ปัญหาเฉพาะหน้า (Troubleshooting)</span>
+                    <span class="skill-chip"><i class="fa-solid fa-users-gear"></i> ความเป็นผู้นำทีม (Leadership)</span>
+                    <span class="skill-chip"><i class="fa-solid fa-clock"></i> การบริหารเวลา (Time Management)</span>
+                    <span class="skill-chip"><i class="fa-solid fa-gamepad"></i> Game Physics & Mechanics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio & Games Section -->
+    <section id="portfolio" class="section">
+        <div class="section-header">
+            <span class="section-tag">// MODULE_04</span>
+            <h2 class="section-title">PORTFOLIO <span class="highlight-pink">&amp; GAMES</span></h2>
+            <p class="section-subtitle">คลังผลงานเกมที่พัฒนา สามารถเข้าไปทดลองเล่นได้ทันที</p>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="arcade-cabinet">
+                <div class="cabinet-marquee">
+                    <span class="marquee-text"><i class="fa-brands fa-itch-io"></i> SOUKIX ITCH.IO ARCADE</span>
+                </div>
+                <div class="cabinet-screen">
+                    <div class="game-preview-box">
+                        <i class="fa-brands fa-itch-io fa-6x arcade-glow-icon"></i>
+                        <div class="game-meta">
+                            <h3>PLAY MY GAMES ONLINE</h3>
+                            <p>รวบรวมโปรเจกต์เกมทั้งหมดที่ผมพัฒนาขึ้น เข้าไปเล่นและดู Devlog ได้ที่ Itch.io</p>
+                        </div>
+                        <a href="https://soukix.itch.io" target="_blank" class="btn btn-arcade">
+                            <i class="fa-solid fa-play"></i> LAUNCH ITCH.IO ARCADE
+                        </a>
+                    </div>
+                </div>
+                <div class="cabinet-controls">
+                    <div class="joystick"></div>
+                    <div class="arcade-buttons">
+                        <span class="btn-circle red"></span>
+                        <span class="btn-circle blue"></span>
+                        <span class="btn-circle yellow"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Cyber Terminal CLI -->
+    <section id="terminal" class="section">
+        <div class="section-header">
+            <span class="section-tag">// MODULE_05</span>
+            <h2 class="section-title">INTERACTIVE <span class="highlight-cyan">CYBER_CLI</span></h2>
+            <p class="section-subtitle">ทดลองสั่งการระบบด้วย Terminal CLI จำลอง</p>
+        </div>
+
+        <div class="cli-container">
+            <div class="cli-header">
+                <div class="term-dots">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <span class="cli-title"><i class="fa-solid fa-terminal"></i> mt_os_terminal@v2.6 ~ bash</span>
+            </div>
+            <div class="cli-body" id="cliOutput">
+                <div class="cli-line intro">MT_OS v2.6.0 (x86_64-iot-gamedev)</div>
+                <div class="cli-line intro">Type <span class="cmd-highlight">'help'</span> or click the quick commands below to explore.</div>
+            </div>
+            <div class="cli-input-row">
+                <span class="cli-prompt">visitor@mt-system:~$</span>
+                <input type="text" id="cliInput" placeholder="Type a command (e.g. help, skills, games, awards)..." autocomplete="off">
+                <button id="cliSubmitBtn" class="cli-send-btn"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <div class="cli-chips">
+                <span class="chip" data-cmd="help">help</span>
+                <span class="chip" data-cmd="about">about</span>
+                <span class="chip" data-cmd="skills">skills</span>
+                <span class="chip" data-cmd="games">games</span>
+                <span class="chip" data-cmd="awards">awards</span>
+                <span class="chip" data-cmd="clear">clear</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="section-header">
+            <span class="section-tag">// MODULE_06</span>
+            <h2 class="section-title">ESTABLISH <span class="highlight-pink">COMM_LINK</span></h2>
+            <p class="section-subtitle">ช่องทางการติดต่อและเชื่อมต่อกับผม</p>
+        </div>
+
+        <div class="contact-grid">
+            <a href="tel:0909611617" class="comm-card">
+                <div class="comm-icon-box cyan">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="comm-info">
+                    <span class="comm-type">VOICE CALL</span>
+                    <h4>090-961-1617</h4>
+                    <span class="comm-action">กดเพื่อโทรออก &gt;</span>
+                </div>
+            </a>
+
+            <a href="mailto:methwin185@gmail.com" class="comm-card">
+                <div class="comm-icon-box pink">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="comm-info">
+                    <span class="comm-type">EMAIL TRANSMISSION</span>
+                    <h4>methwin185@gmail.com</h4>
+                    <span class="comm-action">ส่งอีเมล &gt;</span>
+                </div>
+            </a>
+
+            <a href="https://line.me/ti/p/~soukix_2553" target="_blank" class="comm-card">
+                <div class="comm-icon-box green">
+                    <i class="fa-brands fa-line"></i>
+                </div>
+                <div class="comm-info">
+                    <span class="comm-type">LINE ID / SOCIAL</span>
+                    <h4>soukix_2553</h4>
+                    <span class="comm-action">เพิ่มเพื่อน &gt;</span>
+                </div>
+            </a>
+
+            <a href="https://soukix.itch.io" target="_blank" class="comm-card">
+                <div class="comm-icon-box red">
+                    <i class="fa-brands fa-itch-io"></i>
+                </div>
+                <div class="comm-info">
+                    <span class="comm-type">ITCH.IO PROFILE</span>
+                    <h4>soukix.itch.io</h4>
+                    <span class="comm-action">เยี่ยมชมผลงานเกม &gt;</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="cyber-footer">
+        <div class="footer-content">
+            <div class="footer-logo">&lt;MT_DEV // 2026/&gt;</div>
+            <p>Designed &amp; Developed for Methawin Traithip. Built for Game Dev &amp; IoT Innovation.</p>
+            <div class="footer-status"><span class="status-dot"></span> ALL SYSTEMS OPERATIONAL</div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
